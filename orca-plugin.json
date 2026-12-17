@@ -1,9 +1,8 @@
 {
   "manifestVersion": 2,
-  "publisher": "caleadfooter",
   "id": "system-monitor",
   "name": "System Monitor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Live CPU and NVIDIA GPU utilization, temperature and video memory on Windows.",
   "engines": {
     "orca": ">=1.4.248"

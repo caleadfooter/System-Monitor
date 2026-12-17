@@ -16,7 +16,7 @@ Windows sidebar and status bar for Orca 1.4.248 or later. Open the activity icon
 
 ## Installation
 
-1. Install it from Orca's plugin directory, or run `orca plugin install caleadfooter/Orca-System-Monitor`.
+1. Install it from Orca's plugin directory, or run `orca plugin install Maverick-Mach10/Orca-System-Monitor`.
 2. Review Orca's approval prompt and approve it. The plugin runs its own worker process, so Orca asks first.
 3. Open the activity icon in the right sidebar.
 
