@@ -2,8 +2,15 @@
   "manifestVersion": 2,
   "id": "system-monitor",
   "name": "System Monitor",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Live CPU and NVIDIA GPU utilization, temperature and video memory on Windows.",
+  "author": {
+    "name": "Maverick-Mach10",
+    "url": "https://github.com/Maverick-Mach10"
+  },
+  "repository": "https://github.com/Maverick-Mach10/Orca-System-Monitor",
+  "license": "MIT",
+  "homepage": "https://github.com/Maverick-Mach10/Orca-System-Monitor",
   "engines": {
     "orca": ">=1.4.248"
   },
